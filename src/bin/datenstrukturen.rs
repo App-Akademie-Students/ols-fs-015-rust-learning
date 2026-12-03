@@ -19,3 +19,7 @@ pub fn datenstrukturen_example() {
     zahlen.push(40);
     println!("Erstes Element: {}", zahlen[0]); // 10
 }
+
+fn main() {
+    datenstrukturen_example();
+}

@@ -24,3 +24,13 @@ impl Contact {
         Contact { name, email }
     }
 }
+
+fn main() {
+    let contact = Contact::new(
+        String::from("Micha"),
+        String::from("micha@example.com"),
+    );
+
+    println!("Name: {}", contact.get_name());
+    println!("E-Mail: {}", contact.get_email());
+}
