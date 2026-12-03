@@ -14,7 +14,7 @@ pub fn slices_1() {
 }
 
 pub fn slices_2() {
-    let zahlen = vec![5, 10, 15];
+    let zahlen = vec![5, 10, 15]; 
 
     println!("Summe des Vektors: {}", summe(&zahlen));
     println!("Vektor danach: {zahlen:?}");
